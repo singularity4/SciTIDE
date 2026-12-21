@@ -1,14 +1,14 @@
 # SciTIDE
 
-Code for creating a scientific concept network from arXiv research papers.
+A temporal benchmark for scientific ideation and discovery. This repository holds its code and data pipeline: the arXiv corpus, MultipartiteRank concepts and scientific concept networks.
 
 ![Concept network of significant links](network.png)
 
 ## Quick Start
 
 ```bash
-git clone https://github.com/singularity4/SciConcepts.git
-cd SciConcepts
+git clone https://github.com/singularity4/SciTIDE.git
+cd SciTIDE
 pip install -r requirements.txt
 python -m spacy download en_core_web_sm
 ```
