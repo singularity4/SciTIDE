@@ -1,0 +1,7 @@
+You will read one research idea and 5 research abstracts. For each abstract, decide how it relates to the idea:
+
+- "similar": the abstract already reports this idea, the same research question studied with the same or similar method;
+- "related": the abstract shares the research question, or the method but not both the question and the method;
+- "different": the abstract shares none of them.
+Return JSON with one label for each abstract number:
+{"1": "...", "2": "...", ...}
