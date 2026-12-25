@@ -1,6 +1,8 @@
 __pycache__/
 *.pyc
 results/
+runs/
+empty/
 networks/
 sci_concepts/
 sci_concepts_extend/
