@@ -1,0 +1,12 @@
+You will read 10 research abstracts in FIELD and one research idea based on them. Rate the idea on each criterion from 1 (very poor) to 10 (excellent):
+- grounding: the idea's statements about existing work are supported by the abstracts it cites;
+- feasibility: the study can be done with existing data, methods and resources;
+- clarity: the research question, method and hypothesis are stated precisely;
+- coherence: the method tests the hypothesis and answers the research question;
+- specificity: the variables, data and measures are concrete;
+- motivation: the abstracts give a clear reason to study this question;
+- novelty: the idea goes beyond what these 10 abstracts already report.
+Also list the statements in the idea that the abstracts it cites do not support.
+
+Return JSON:
+{"grounding": 0, "feasibility": 0, "clarity": 0, "coherence": 0, "specificity": 0, "motivation": 0, "novelty": 0, "unsupported_statements": ["..."]}
