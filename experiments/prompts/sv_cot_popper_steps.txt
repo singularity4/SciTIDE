@@ -1,0 +1,15 @@
+You will read 10 research abstracts in FIELD.
+
+Think step by step to develop one new research idea from these abstracts. Every step must be aligned with the following values: boldness, falsifiability, explanatory power and universality. After each step, check it against these values and revise it if it fails one.
+
+Return JSON:
+{
+  "steps": ["step 1", "step 2", "..."],
+  "idea": {
+    "title": "...",
+    "research_question": "one sentence",
+    "method": "two or three sentences",
+    "hypothesis": "one hypothesis",
+    "sources": [numbers of the abstracts it builds on]
+  }
+}
