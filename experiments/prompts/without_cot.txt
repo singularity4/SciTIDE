@@ -1,0 +1,14 @@
+You will read 10 research abstracts in FIELD.
+
+Develop one new research idea from these abstracts.
+
+Return JSON:
+{
+  "idea": {
+    "title": "...",
+    "research_question": "one sentence",
+    "method": "two or three sentences",
+    "hypothesis": "one hypothesis",
+    "sources": [numbers of the abstracts it builds on]
+  }
+}
